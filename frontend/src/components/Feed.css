@@ -1,0 +1,9 @@
+.feed-container {
+  padding: 24px;
+}
+
+.feed-title {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 32px;
+}
